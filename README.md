@@ -1,116 +1,185 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:A78BFA&height=200&section=header&text=Mukku%20Takur%20Reddy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%94%20Machine%20Learning%20%C2%B7%20Generative%20AI%20%C2%B7%20LLMs%20%C2%B7%20RAG&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6366F1,100:00FFFF&height=220&section=header&text=Mukku%20Takur%20Reddy&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG%20%E2%80%A2%20Backend&descAlignY=56&descSize=17" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Takur+%E2%80%94+I+build+AI+products;Forecasting+models+%7C+RAG+pipelines+%7C+Multi-agent+systems;Code+is+how+I+turn+models+into+products" alt="Typing SVG" />
+
+<br/>
 
 <a href="https://portfolio-takurreddy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00FFFF?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
 <a href="https://www.linkedin.com/in/takur-reddy-mukku-9b601230b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:takurmukku158@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00FFFF&center=true&vCenter=true&width=640&lines=Building+forecasting+models+%26+RAG+pipelines;Multi-agent+systems+that+cite+their+sources;Turning+ML+models+into+real%2C+usable+products" alt="Typing SVG" />
+<a href="mailto:takurmukku158@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=Takurreddy&label=Profile%20views&color=6366F1&style=for-the-badge" alt="Profile views" />
 
 </div>
 
-## ✧ About Me
+---
 
-I'm an undergraduate (2024–28) at **Aditya University** building intelligent, end-to-end applications that blend **Machine Learning / Generative AI** with **backend engineering**. Currently a **Backend & Data Engineer** on the AirPulse IQ project (Infosys Springboard).
+## 🧑‍💻 `$ whoami`
 
-- 🔭 Building forecasting models, RAG pipelines & multi-agent architectures
-- ⚙️ Deploying backends with FastAPI, Docker & PostgreSQL/InfluxDB
-- 🧪 I like spec-first development — specification, plan, tasks, then code
-- 🌱 Currently learning: deep learning, NLP & prompt engineering, CI/CD with DevOps
-- 💬 Ask me about LSTM forecasting, LangChain agents, or FastAPI backends
+```yaml
+name: Mukku Takur Reddy
+role: AI/ML Engineer & Backend Developer
+education: Undergraduate (2024–28), Aditya University
+currently: Backend & Data Engineer — AirPulse IQ (Infosys Springboard)
+focus:
+  - Machine Learning & time-series forecasting
+  - Generative AI, LLMs & RAG pipelines
+  - Multi-agent systems with verified citations
+  - FastAPI backends, Docker & cloud deployment
+learning: [Deep Learning, NLP & Prompt Engineering, CI/CD with DevOps]
+motto: "Code is how I turn models into products."
+```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=20&section=header&color=7933FF,00FFFF" width="100%" />
+- 🔭 I'm currently building **AirAware India** — AQI forecasting with health advisories and air-quality-aware routing
+- 🤖 I build **multi-agent systems** where every claim is traced back to a real source
+- 🧪 Spec-first developer: specification → plan → tasks → code → tests
+- 💬 Ask me about **LSTM forecasting, LangChain, RAG, FastAPI**
+- 📫 Reach me at **takurmukku158@gmail.com**
+
+---
+
+## 🎯 Domain Expertise
+
+| Domain | What I do |
+|---|---|
+| 🤖 **Machine Learning** | Forecasting (LSTM), classification, model evaluation, data preprocessing pipelines |
+| 🧠 **Generative AI** | LLM apps, RAG pipelines, prompt engineering, multi-agent orchestration |
+| ⚙️ **Backend Engineering** | FastAPI / Django / Node.js APIs, PostgreSQL, InfluxDB, Redis, Docker |
+| 🌐 **Frontend** | React dashboards, data visualisation, maps & route planning |
+| 🚀 **DevOps & Deployment** | Docker, Vercel, Render, CI/CD, spec-driven development |
+
+---
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[AirAware India](https://github.com/Takurreddy/Air-prediction-)** · [Live demo](https://air-prediction.vercel.app/) | LSTM-based AQI forecasting with health advisories, data-freshness labelling & air-quality-aware route planning | Python · LSTM · FastAPI · React · PostgreSQL · InfluxDB · Docker |
-| **[Multi-Agent Research System](https://github.com/Takurreddy/multi-agent-research-system)** | Cooperative search / reader / writer / critic agents with citation verification — every claim traced to a scraped source | LangChain · LLMs · Tavily · Streamlit |
-| **[PhishGuard AI](https://github.com/Takurreddy/PhishGuard-AI)** | ML classifier for malicious URL detection, served via FastAPI with a React frontend | Scikit-learn · FastAPI · React |
-| **[AI Financial Advisor](https://github.com/Takurreddy/AI-Financial-Advisor)** | AI-assisted decision-support workflows for personal finance | Python · AI Applications |
+<details open>
+<summary><b>🌫️ AirAware India — Air Quality Forecasting & Route Planning</b></summary>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=20&section=header&color=00FFFF,7933FF" width="100%" />
+LSTM-based AQI forecasting platform with CPCB health advisories, data-freshness labelling (measured vs. modelled), and air-quality-aware route analysis for travel across India.
 
-## ⚙️ Tech Stack
+**Stack:** `Python` `LSTM` `FastAPI` `React` `PostgreSQL` `InfluxDB` `Docker` `Vercel`
+
+🔗 [Live Demo](https://air-prediction.vercel.app/) · [Repository](https://github.com/Takurreddy/Air-prediction-)
+
+</details>
+
+<details>
+<summary><b>🔎 Multi-Agent Research System — Citation-Verified AI Research</b></summary>
+<br/>
+
+Cooperative search / reader / writer / critic agents built with LangChain. Citations are verified against actually-scraped sources — untraced claims are flagged, and if every scrape fails it returns an honest partial report instead of inventing sources.
+
+**Stack:** `LangChain` `LLMs` `Tavily` `BeautifulSoup` `Streamlit`
+
+🔗 [Repository](https://github.com/Takurreddy/multi-agent-research-system)
+
+</details>
+
+<details>
+<summary><b>🛡️ PhishGuard AI — Malicious URL Detection</b></summary>
+<br/>
+
+ML classifier that detects phishing / malicious URLs, served through a FastAPI backend with a React frontend.
+
+**Stack:** `Scikit-learn` `FastAPI` `React`
+
+🔗 [Repository](https://github.com/Takurreddy/PhishGuard-AI)
+
+</details>
+
+<details>
+<summary><b>💰 AI Financial Advisor</b></summary>
+<br/>
+
+AI-assisted decision-support workflows for personal finance.
+
+**Stack:** `Python` `AI Applications`
+
+🔗 [Repository](https://github.com/Takurreddy/AI-Financial-Advisor)
+
+</details>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,cs,dart&theme=dark" alt="Languages" />
 
 **AI / ML & Data**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="AI ML" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 
-**Backend, Frontend & Databases**
+**Backend · Frontend · Databases**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,react,postgres,redis,mongodb,supabase&theme=dark" alt="Backend Frontend DB" />
 
 **DevOps & Tools**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+<img src="https://skillicons.dev/icons?i=docker,git,github,vercel,linux,postman&theme=dark" alt="DevOps Tools" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=20&section=header&color=7933FF,00FFFF" width="100%" />
+</div>
 
-## 📊 GitHub Dashboard
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Takurreddy&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&ring=00FFFF&fire=7933FF&currStreakLabel=7933FF" height="165" />
-<img src="https://streak-stats.demolab.com?user=Takurreddy&theme=radical&hide_border=true&background=0D1117&ring=00FFFF&fire=7933FF&currStreakLabel=7933FF" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Takurreddy&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF&ring=00FFFF" height="170" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com?user=Takurreddy&theme=radical&hide_border=true&background=0D1117&ring=00FFFF&fire=6366F1&currStreakLabel=00FFFF" height="170" alt="GitHub streak" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Takurreddy&langs_count=8&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF4D8D&text_color=FFFFFF&hide=Jupyter%20Notebook" height="190" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Takurreddy&langs_count=8&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FFFF&text_color=FFFFFF&hide=Jupyter%20Notebook" height="190" alt="Top languages" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Takurreddy&bg_color=0D1117&color=00FFFF&line=7933FF&point=FFFFFF&hide_border=true" width="97%" />
+<img src="https://github-profile-trophy.vercel.app/?username=Takurreddy&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Takurreddy&bg_color=0D1117&color=00FFFF&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="97%" alt="Contribution activity graph" />
 
 </div>
 
-## 🧑‍💻 Pinned Repositories
+---
+
+## 📌 Pinned Repositories
 
 <div align="center">
 
-<a href="https://github.com/Takurreddy/Air-prediction-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=Air-prediction-&theme=dark&hide_border=true&bg_color=0D1117" /></a>
-<a href="https://github.com/Takurreddy/multi-agent-research-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=multi-agent-research-system&theme=dark&hide_border=true&bg_color=0D1117" /></a>
-<a href="https://github.com/Takurreddy/PhishGuard-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=PhishGuard-AI&theme=dark&hide_border=true&bg_color=0D1117" /></a>
-<a href="https://github.com/Takurreddy/HDL-Forge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=HDL-Forge&theme=dark&hide_border=true&bg_color=0D1117" /></a>
+<a href="https://github.com/Takurreddy/Air-prediction-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=Air-prediction-&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="AirAware India" /></a>
+<a href="https://github.com/Takurreddy/multi-agent-research-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=multi-agent-research-system&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="Multi-Agent Research System" /></a>
+<a href="https://github.com/Takurreddy/PhishGuard-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=PhishGuard-AI&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="PhishGuard AI" /></a>
+<a href="https://github.com/Takurreddy/HDL-Forge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=HDL-Forge&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="HDL-Forge" /></a>
 
 </div>
+
+---
+
+## 🌐 Connect With Me
 
 <div align="center">
 
-**"Code is how I turn models into products."**
+<a href="https://github.com/Takurreddy"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://portfolio-takurreddy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00FFFF?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
+<a href="https://www.linkedin.com/in/takur-reddy-mukku-9b601230b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:takurmukku158@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev quote" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,100:6366F1&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFFF,50:6366F1,100:0D1117&height=110&section=footer" width="100%" />
