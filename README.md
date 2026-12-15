@@ -9,7 +9,13 @@
 
 </div>
 
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FFFF&center=true&vCenter=true&width=720&lines=Forecasting+models+%7C+RAG+pipelines+%7C+Multi-agent+systems;Every+citation+verified.+Every+forecast+labelled.;Code+is+how+I+turn+models+into+products" alt="Typing SVG" />
+</div>
+
 ## Hey! I'm Takur <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" alt="👋">
+
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" align="right" width="320" alt="Coding animation" />
 
 - 🤖 I build **AI products** — forecasting models, RAG pipelines & multi-agent systems
 - 🎓 Undergraduate (2024–28) at **Aditya University** · Backend & Data Engineer on **AirPulse IQ** (Infosys Springboard)
@@ -17,6 +23,22 @@
 - 🧪 Spec-first developer: specification → plan → tasks → code → tests
 - ⚡ Fun fact: my research agents aren't allowed to cite a source they didn't actually scrape
 - 📫 Reach me at **takurmukku158@gmail.com**
+
+<details>
+<summary><b>🧑‍💻 <code>$ whoami --full</code></b></summary>
+<br/>
+
+```yaml
+name: Mukku Takur Reddy
+role: AI/ML Engineer & Backend Developer
+education: Undergraduate (2024–28), Aditya University
+currently: Backend & Data Engineer — AirPulse IQ (Infosys Springboard)
+focus: [ML forecasting, Generative AI, LLMs, RAG, multi-agent systems, FastAPI]
+learning: [Deep Learning, NLP & Prompt Engineering, CI/CD with DevOps]
+motto: "Code is how I turn models into products."
+```
+
+</details>
 
 ---
 
@@ -40,9 +62,24 @@ ML classifier for malicious URL detection, served via FastAPI with a React front
 AI-assisted decision-support workflows for personal finance.
 `Python` `AI Applications`
 
+<div align="center">
+
+<a href="https://github.com/Takurreddy/Air-prediction-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=Air-prediction-&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="AirAware India" /></a>
+<a href="https://github.com/Takurreddy/multi-agent-research-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=multi-agent-research-system&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="Multi-Agent Research System" /></a>
+<a href="https://github.com/Takurreddy/PhishGuard-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=PhishGuard-AI&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="PhishGuard AI" /></a>
+<a href="https://github.com/Takurreddy/HDL-Forge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=HDL-Forge&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="HDL-Forge" /></a>
+
+</div>
+
 ---
 
 ## 🧰 Toolbox
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,tensorflow,pytorch,sklearn,fastapi,django,nodejs,react,postgres,supabase,redis,docker,git,github,vercel,linux&theme=dark&perline=10" alt="Skill icons" />
+</div>
+
+<br/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
