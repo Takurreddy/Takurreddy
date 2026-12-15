@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Mukku Takur Reddy — AI/ML Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#1b1440"/>
+      <stop offset="1" stop-color="#062a33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#00ffff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.15" r="0.55">
+      <stop offset="0" stop-color="#00ffff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#00ffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#glow)"/>
+  <g fill="none" stroke="#6366f1" stroke-opacity="0.35">
+    <circle cx="1020" cy="80" r="46"/>
+    <circle cx="1110" cy="180" r="30"/>
+    <circle cx="950" cy="220" r="20"/>
+    <circle cx="1060" cy="280" r="14"/>
+    <path d="M1020 80 L1110 180 L950 220 L1020 80 M1110 180 L1060 280 L950 220"/>
+  </g>
+  <g fill="#00ffff">
+    <circle cx="1020" cy="80" r="6"/>
+    <circle cx="1110" cy="180" r="5"/>
+    <circle cx="950" cy="220" r="4"/>
+    <circle cx="1060" cy="280" r="4"/>
+  </g>
+  <text x="70" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#00ffff">$ whoami</text>
+  <text x="68" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff">Mukku Takur Reddy</text>
+  <rect x="70" y="192" width="420" height="6" rx="3" fill="url(#accent)"/>
+  <text x="70" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#c9d1d9">AI/ML Engineer · Generative AI · LLMs · RAG · Backend</text>
+  <text x="70" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#8b949e">forecasting models → multi-agent systems → real products</text>
+</svg>
