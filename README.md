@@ -64,10 +64,10 @@ AI-assisted decision-support workflows for personal finance.
 
 <div align="center">
 
-<a href="https://github.com/Takurreddy/Air-prediction-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=Air-prediction-&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="AirAware India" /></a>
-<a href="https://github.com/Takurreddy/multi-agent-research-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=multi-agent-research-system&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="Multi-Agent Research System" /></a>
-<a href="https://github.com/Takurreddy/PhishGuard-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=PhishGuard-AI&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="PhishGuard AI" /></a>
-<a href="https://github.com/Takurreddy/HDL-Forge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Takurreddy&repo=HDL-Forge&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="HDL-Forge" /></a>
+<a href="https://github.com/Takurreddy/Air-prediction-"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Takurreddy&repo=Air-prediction-&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="AirAware India" /></a>
+<a href="https://github.com/Takurreddy/multi-agent-research-system"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Takurreddy&repo=multi-agent-research-system&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="Multi-Agent Research System" /></a>
+<a href="https://github.com/Takurreddy/PhishGuard-AI"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Takurreddy&repo=PhishGuard-AI&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="PhishGuard AI" /></a>
+<a href="https://github.com/Takurreddy/HDL-Forge"><img src="https://github-readme-stats.shion.dev/api/pin/?username=Takurreddy&repo=HDL-Forge&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" alt="HDL-Forge" /></a>
 
 </div>
 
@@ -108,20 +108,21 @@ AI-assisted decision-support workflows for personal finance.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Takurreddy&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.shion.dev/api?username=Takurreddy&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=6366F1&text_color=FFFFFF" height="170" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=Takurreddy&theme=radical&hide_border=true&background=0D1117&ring=00FFFF&fire=6366F1&currStreakLabel=00FFFF" height="170" alt="GitHub streak" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Takurreddy&langs_count=8&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FFFF&text_color=FFFFFF&hide=Jupyter%20Notebook" height="190" alt="Top languages" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Takurreddy&langs_count=8&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FFFF&text_color=FFFFFF&hide=Jupyter%20Notebook" height="190" alt="Top languages" />
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Takurreddy&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Takurreddy&theme=radical" width="97%" alt="Profile summary" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Takurreddy&bg_color=0D1117&color=00FFFF&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="97%" alt="Contribution activity graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Takurreddy&theme=radical" height="190" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Takurreddy&theme=radical" height="190" alt="Most commit language" />
 
 <br/>
 
