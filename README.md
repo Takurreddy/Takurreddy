@@ -73,6 +73,24 @@ AI-assisted decision-support workflows for personal finance.
 
 ---
 
+## 📌 Impact
+
+<div align="center">
+
+| 🚀 Projects shipped | 🌐 Live products | 🤖 AI systems | 🧪 Tests written |
+|:---:|:---:|:---:|:---:|
+| 20+ public repos | AirAware India on Vercel | Multi-agent research with verified citations | 39 automated tests across featured projects |
+
+</div>
+
+## 🛤️ Journey
+
+- **2024** — Started undergraduate studies at Aditya University
+- **2025** — Built ML projects: phishing detection, medical diagnosis, hospital management
+- **2026** — Backend & Data Engineer on AirPulse IQ (Infosys Springboard); shipped AirAware India and a citation-verified multi-agent research system
+
+---
+
 ## 🧰 Toolbox
 
 <div align="center">
